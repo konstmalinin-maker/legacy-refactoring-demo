@@ -1,4 +1,6 @@
 import datetime
+import smtplib
+from email.message import EmailMessage
 from collections.abc import Callable
 
 DISCOUNT_RATE = 0.1
@@ -72,15 +74,25 @@ def generate_report(
     *,
     log_writer: Callable[[float], None] | None = None,
     printer: Callable[[str], None] | None = None,
+    smtp_settings: dict | None = None,
 ) -> dict:
     """Calculate a report, log its total, and print its short summary."""
     lines, total = _build_report(items, sales_type)
     writer = _default_file_log_writer if log_writer is None else log_writer
     writer(total)
     _print_summary(total, lines, print if printer is None else printer)
-    return {
+    report = {
         "lines": lines,
         "total": total,
         "count": len(lines),
         "date": str(datetime.datetime.now()),
     }
+    if smtp_settings is not None:
+        message = EmailMessage()
+        message["From"] = smtp_settings["sender"]
+        message["To"] = smtp_settings["recipient"]
+        message["Subject"] = "Sales report"
+        message.set_content("\n".join(report["lines"]) + f"\nTotal: {total}")
+        with smtplib.SMTP(smtp_settings["host"], smtp_settings["port"], timeout=5) as session:
+            session.send_message(message)
+    return report
