@@ -4,7 +4,8 @@ from unittest.mock import patch, mock_open, call
 
 import pytest
 
-from app.report_generator import generate_report, generate_report_v2
+from app import report_generator as module
+from app.report_generator import generate_report
 
 SAMPLE = [
     dict(name="Widget A", price=500, qty=2),
@@ -77,10 +78,10 @@ def test_nonpositive_quantities():
     assert result["total"] == 0
 
 
-def test_duplicate_matches():
-    """Both legacy entry points produce the same result under identical inputs."""
-    for sales_type in ("retail", "wholesale", "other"):
-        assert generate_report(SAMPLE, sales_type) == generate_report_v2(SAMPLE, sales_type)
+def test_no_duplicate_entry_point():
+    """The obsolete public function disappears intentionally; golden behavior remains."""
+    assert not hasattr(module, "generate_report_v2")
+    assert not hasattr(module, "proc_v2")
 
 
 def test_unknown_type_uses_base_price():

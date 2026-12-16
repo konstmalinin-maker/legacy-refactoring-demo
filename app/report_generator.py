@@ -70,8 +70,3 @@ def generate_report(items: list[dict], sales_type: str) -> dict:
         "count": len(lines),
         "date": str(datetime.datetime.now()),
     }
-
-
-def generate_report_v2(items: list[dict], sales_type: str) -> dict:
-    """Legacy duplicate retained briefly to check parity after extraction."""
-    return generate_report(items, sales_type)
