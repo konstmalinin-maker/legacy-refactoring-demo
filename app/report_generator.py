@@ -1,4 +1,5 @@
 import datetime
+from collections.abc import Callable
 
 DISCOUNT_RATE = 0.1
 TAX_RATE = 0.2
@@ -49,21 +50,28 @@ def _build_report(items: list[dict], sales_type: str) -> tuple[list[str], float]
     return lines, total
 
 
-def _log_report(total: float) -> None:
+def _default_file_log_writer(total: float) -> None:
     with open(LOG_FILE, "a") as handle:
         handle.write(f"{datetime.datetime.now()} - Total: {total}\n")
 
 
-def _print_summary(total: float, lines: list[str]) -> None:
-    print(f"Report generated. Total: {total}")
-    print(f"Items processed: {len(lines)}")
+def _print_summary(total: float, lines: list[str], printer: Callable[[str], None]) -> None:
+    printer(f"Report generated. Total: {total}")
+    printer(f"Items processed: {len(lines)}")
 
 
-def generate_report(items: list[dict], sales_type: str) -> dict:
+def generate_report(
+    items: list[dict],
+    sales_type: str,
+    *,
+    log_writer: Callable[[float], None] | None = None,
+    printer: Callable[[str], None] | None = None,
+) -> dict:
     """Calculate a report, log its total, and print its short summary."""
     lines, total = _build_report(items, sales_type)
-    _log_report(total)
-    _print_summary(total, lines)
+    writer = _default_file_log_writer if log_writer is None else log_writer
+    writer(total)
+    _print_summary(total, lines, print if printer is None else printer)
     return {
         "lines": lines,
         "total": total,

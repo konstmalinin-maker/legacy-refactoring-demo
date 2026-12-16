@@ -100,3 +100,14 @@ def test_bonus_strict_threshold():
     result = generate_report([dict(name="X", price=1000, qty=10)], "other")
     assert result["lines"] == ["X: 10000.00"]
     assert result["total"] == 10000
+
+
+def test_custom_writer_and_printer(isolate_effects):
+    """Inject side-effect collectors and verify the default file and print are untouched."""
+    handle, printer = isolate_effects
+    log_calls, output = [], []
+    result = generate_report(SAMPLE, "retail", log_writer=log_calls.append, printer=output.append)
+    assert log_calls == [result["total"]]
+    assert output == ["Report generated. Total: 3540.0", "Items processed: 3"]
+    handle.assert_not_called()
+    printer.assert_not_called()
