@@ -1,0 +1,2028 @@
+[
+  {
+    "items": [
+      {
+        "name": "case0-item0",
+        "price": 1000,
+        "qty": 3
+      },
+      {
+        "name": "case0-item1",
+        "price": 1000,
+        "qty": 0
+      },
+      {
+        "name": "case0-item2",
+        "price": 1000,
+        "qty": 3
+      },
+      {
+        "name": "case0-item3",
+        "price": 2655,
+        "qty": 7
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case0-item0: 3600.00",
+          "case0-item2: 3600.00",
+          "case0-item3: 20071.80",
+          "Bonus: -1363.59"
+        ],
+        "total": 25908.21,
+        "count": 4
+      },
+      "stdout": "Report generated. Total: 25908.21\nItems processed: 4\n",
+      "log_tail": "Total: 25908.21\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case1-item0",
+        "price": 0,
+        "qty": 0
+      },
+      {
+        "name": "case1-item1",
+        "price": 0,
+        "qty": -1
+      },
+      {
+        "name": "case1-item2",
+        "price": 1001,
+        "qty": 0
+      },
+      {
+        "name": "case1-item3",
+        "price": 1001,
+        "qty": 3
+      },
+      {
+        "name": "case1-item4",
+        "price": 1000,
+        "qty": 4
+      },
+      {
+        "name": "case1-item5",
+        "price": 3933,
+        "qty": 1
+      },
+      {
+        "name": "case1-item6",
+        "price": 1001,
+        "qty": 9
+      },
+      {
+        "name": "case1-item7",
+        "price": 2508,
+        "qty": 8
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case1-item3: 2567.56",
+          "case1-item4: 3800.00",
+          "case1-item5: 3362.72",
+          "case1-item6: 7702.69",
+          "case1-item7: 17154.72",
+          "Bonus: -1729.38"
+        ],
+        "total": 32858.31025,
+        "count": 6
+      },
+      "stdout": "Report generated. Total: 32858.31025\nItems processed: 6\n",
+      "log_tail": "Total: 32858.31025\n"
+    }
+  },
+  {
+    "items": [],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [],
+        "total": 0,
+        "count": 0
+      },
+      "stdout": "Report generated. Total: 0\nItems processed: 0\n",
+      "log_tail": "Total: 0\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case3-item0",
+        "price": 0,
+        "qty": 4
+      },
+      {
+        "name": "case3-item1",
+        "price": 1000,
+        "qty": -1
+      },
+      {
+        "name": "case3-item2",
+        "price": 1001,
+        "qty": 5
+      },
+      {
+        "name": "case3-item3",
+        "price": 1001,
+        "qty": 6
+      },
+      {
+        "name": "case3-item4",
+        "price": 5860,
+        "qty": 9
+      },
+      {
+        "name": "case3-item5",
+        "price": 1001,
+        "qty": -1
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case3-item0: 0.00",
+          "case3-item2: 5405.40",
+          "case3-item3: 6486.48",
+          "case3-item4: 56959.20",
+          "Bonus: -3442.55"
+        ],
+        "total": 65408.526,
+        "count": 5
+      },
+      "stdout": "Report generated. Total: 65408.526\nItems processed: 5\n",
+      "log_tail": "Total: 65408.526\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case4-item0",
+        "price": 1001,
+        "qty": 9
+      },
+      {
+        "name": "case4-item1",
+        "price": 0,
+        "qty": 3
+      },
+      {
+        "name": "case4-item2",
+        "price": 3252,
+        "qty": 6
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case4-item0: 7702.69",
+          "case4-item1: 0.00",
+          "case4-item2: 16682.76",
+          "Bonus: -1219.27"
+        ],
+        "total": 23166.18225,
+        "count": 4
+      },
+      "stdout": "Report generated. Total: 23166.18225\nItems processed: 4\n",
+      "log_tail": "Total: 23166.18225\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case5-item0",
+        "price": 1721,
+        "qty": 2
+      },
+      {
+        "name": "case5-item1",
+        "price": 2949,
+        "qty": 2
+      },
+      {
+        "name": "case5-item2",
+        "price": 1000,
+        "qty": 0
+      },
+      {
+        "name": "case5-item3",
+        "price": 1000,
+        "qty": 6
+      },
+      {
+        "name": "case5-item4",
+        "price": 0,
+        "qty": 7
+      },
+      {
+        "name": "case5-item5",
+        "price": 1000,
+        "qty": 8
+      },
+      {
+        "name": "case5-item6",
+        "price": 1000,
+        "qty": 8
+      },
+      {
+        "name": "case5-item7",
+        "price": 5914,
+        "qty": -1
+      }
+    ],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [
+          "case5-item0: 3097.80",
+          "case5-item1: 5308.20",
+          "case5-item3: 6000.00",
+          "case5-item4: 0.00",
+          "case5-item5: 8000.00",
+          "case5-item6: 8000.00",
+          "Bonus: -1520.30"
+        ],
+        "total": 28885.7,
+        "count": 7
+      },
+      "stdout": "Report generated. Total: 28885.7\nItems processed: 7\n",
+      "log_tail": "Total: 28885.7\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case6-item0",
+        "price": 1001,
+        "qty": 8
+      },
+      {
+        "name": "case6-item1",
+        "price": 3889,
+        "qty": 5
+      },
+      {
+        "name": "case6-item2",
+        "price": 3965,
+        "qty": 5
+      },
+      {
+        "name": "case6-item3",
+        "price": 1001,
+        "qty": 8
+      },
+      {
+        "name": "case6-item4",
+        "price": 0,
+        "qty": 3
+      },
+      {
+        "name": "case6-item5",
+        "price": 4457,
+        "qty": 5
+      },
+      {
+        "name": "case6-item6",
+        "price": 1977,
+        "qty": 2
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case6-item0: 8648.64",
+          "case6-item1: 21000.60",
+          "case6-item2: 21411.00",
+          "case6-item3: 8648.64",
+          "case6-item4: 0.00",
+          "case6-item5: 24067.80",
+          "case6-item6: 4270.32",
+          "Bonus: -4402.35"
+        ],
+        "total": 83644.65,
+        "count": 8
+      },
+      "stdout": "Report generated. Total: 83644.65\nItems processed: 8\n",
+      "log_tail": "Total: 83644.65\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case7-item0",
+        "price": 1000,
+        "qty": 5
+      },
+      {
+        "name": "case7-item1",
+        "price": 1000,
+        "qty": 9
+      },
+      {
+        "name": "case7-item2",
+        "price": 1001,
+        "qty": 7
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case7-item0: 4750.00",
+          "case7-item1: 8550.00",
+          "case7-item2: 5990.98",
+          "Bonus: -964.55"
+        ],
+        "total": 18326.43575,
+        "count": 4
+      },
+      "stdout": "Report generated. Total: 18326.43575\nItems processed: 4\n",
+      "log_tail": "Total: 18326.43575\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case8-item0",
+        "price": 0,
+        "qty": 3
+      },
+      {
+        "name": "case8-item1",
+        "price": 1001,
+        "qty": 8
+      },
+      {
+        "name": "case8-item2",
+        "price": 1001,
+        "qty": 6
+      },
+      {
+        "name": "case8-item3",
+        "price": 1000,
+        "qty": -1
+      },
+      {
+        "name": "case8-item4",
+        "price": 0,
+        "qty": 7
+      },
+      {
+        "name": "case8-item5",
+        "price": 0,
+        "qty": 9
+      },
+      {
+        "name": "case8-item6",
+        "price": 0,
+        "qty": 1
+      }
+    ],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [
+          "case8-item0: 0.00",
+          "case8-item1: 7207.20",
+          "case8-item2: 5405.40",
+          "case8-item4: 0.00",
+          "case8-item5: 0.00",
+          "case8-item6: 0.00",
+          "Bonus: -630.63"
+        ],
+        "total": 11981.97,
+        "count": 7
+      },
+      "stdout": "Report generated. Total: 11981.97\nItems processed: 7\n",
+      "log_tail": "Total: 11981.97\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case9-item0",
+        "price": 1001,
+        "qty": 4
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case9-item0: 4324.32"
+        ],
+        "total": 4324.32,
+        "count": 1
+      },
+      "stdout": "Report generated. Total: 4324.32\nItems processed: 1\n",
+      "log_tail": "Total: 4324.32\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case10-item0",
+        "price": 3158,
+        "qty": 2
+      },
+      {
+        "name": "case10-item1",
+        "price": 1001,
+        "qty": 9
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case10-item0: 5400.18",
+          "case10-item1: 7702.69",
+          "Bonus: -655.14"
+        ],
+        "total": 12447.73125,
+        "count": 3
+      },
+      "stdout": "Report generated. Total: 12447.73125\nItems processed: 3\n",
+      "log_tail": "Total: 12447.73125\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case11-item0",
+        "price": 0,
+        "qty": 1
+      },
+      {
+        "name": "case11-item1",
+        "price": 1001,
+        "qty": 9
+      },
+      {
+        "name": "case11-item2",
+        "price": 1464,
+        "qty": 2
+      },
+      {
+        "name": "case11-item3",
+        "price": 2873,
+        "qty": 2
+      },
+      {
+        "name": "case11-item4",
+        "price": 0,
+        "qty": 1
+      }
+    ],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [
+          "case11-item0: 0.00",
+          "case11-item1: 8108.10",
+          "case11-item2: 2635.20",
+          "case11-item3: 5171.40",
+          "case11-item4: 0.00",
+          "Bonus: -795.74"
+        ],
+        "total": 15118.965,
+        "count": 6
+      },
+      "stdout": "Report generated. Total: 15118.965\nItems processed: 6\n",
+      "log_tail": "Total: 15118.965\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case12-item0",
+        "price": 4909,
+        "qty": 1
+      },
+      {
+        "name": "case12-item1",
+        "price": 1000,
+        "qty": 8
+      },
+      {
+        "name": "case12-item2",
+        "price": 1000,
+        "qty": -1
+      },
+      {
+        "name": "case12-item3",
+        "price": 3913,
+        "qty": 1
+      },
+      {
+        "name": "case12-item4",
+        "price": 1000,
+        "qty": 4
+      },
+      {
+        "name": "case12-item5",
+        "price": 1000,
+        "qty": 3
+      },
+      {
+        "name": "case12-item6",
+        "price": 1001,
+        "qty": 8
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case12-item0: 5301.72",
+          "case12-item1: 9600.00",
+          "case12-item3: 4226.04",
+          "case12-item4: 4800.00",
+          "case12-item5: 3600.00",
+          "case12-item6: 8648.64",
+          "Bonus: -1808.82"
+        ],
+        "total": 34367.58,
+        "count": 7
+      },
+      "stdout": "Report generated. Total: 34367.58\nItems processed: 7\n",
+      "log_tail": "Total: 34367.58\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case13-item0",
+        "price": 3379,
+        "qty": 0
+      },
+      {
+        "name": "case13-item1",
+        "price": 0,
+        "qty": 7
+      },
+      {
+        "name": "case13-item2",
+        "price": 1000,
+        "qty": 2
+      },
+      {
+        "name": "case13-item3",
+        "price": 1001,
+        "qty": 2
+      },
+      {
+        "name": "case13-item4",
+        "price": 543,
+        "qty": -1
+      },
+      {
+        "name": "case13-item5",
+        "price": 0,
+        "qty": 6
+      },
+      {
+        "name": "case13-item6",
+        "price": 0,
+        "qty": 7
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case13-item1: 0.00",
+          "case13-item2: 1900.00",
+          "case13-item3: 1711.71",
+          "case13-item5: 0.00",
+          "case13-item6: 0.00"
+        ],
+        "total": 3611.71,
+        "count": 5
+      },
+      "stdout": "Report generated. Total: 3611.71\nItems processed: 5\n",
+      "log_tail": "Total: 3611.71\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case14-item0",
+        "price": 1000,
+        "qty": 1
+      },
+      {
+        "name": "case14-item1",
+        "price": 2071,
+        "qty": 7
+      },
+      {
+        "name": "case14-item2",
+        "price": 3244,
+        "qty": 7
+      },
+      {
+        "name": "case14-item3",
+        "price": 1001,
+        "qty": 2
+      },
+      {
+        "name": "case14-item4",
+        "price": 0,
+        "qty": 8
+      },
+      {
+        "name": "case14-item5",
+        "price": 0,
+        "qty": 8
+      },
+      {
+        "name": "case14-item6",
+        "price": 1000,
+        "qty": 4
+      },
+      {
+        "name": "case14-item7",
+        "price": 1001,
+        "qty": 1
+      }
+    ],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [
+          "case14-item0: 1000.00",
+          "case14-item1: 13047.30",
+          "case14-item2: 20437.20",
+          "case14-item3: 1801.80",
+          "case14-item4: 0.00",
+          "case14-item5: 0.00",
+          "case14-item6: 4000.00",
+          "case14-item7: 900.90",
+          "Bonus: -2059.36"
+        ],
+        "total": 39127.840000000004,
+        "count": 9
+      },
+      "stdout": "Report generated. Total: 39127.840000000004\nItems processed: 9\n",
+      "log_tail": "Total: 39127.840000000004\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case15-item0",
+        "price": 1000,
+        "qty": 4
+      },
+      {
+        "name": "case15-item1",
+        "price": 1001,
+        "qty": 1
+      },
+      {
+        "name": "case15-item2",
+        "price": 1000,
+        "qty": 7
+      },
+      {
+        "name": "case15-item3",
+        "price": 1001,
+        "qty": 6
+      },
+      {
+        "name": "case15-item4",
+        "price": 1000,
+        "qty": 5
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case15-item0: 4800.00",
+          "case15-item1: 1081.08",
+          "case15-item2: 8400.00",
+          "case15-item3: 6486.48",
+          "case15-item4: 6000.00",
+          "Bonus: -1338.38"
+        ],
+        "total": 25429.181999999997,
+        "count": 6
+      },
+      "stdout": "Report generated. Total: 25429.181999999997\nItems processed: 6\n",
+      "log_tail": "Total: 25429.181999999997\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case16-item0",
+        "price": 1001,
+        "qty": 7
+      },
+      {
+        "name": "case16-item1",
+        "price": 1000,
+        "qty": 7
+      },
+      {
+        "name": "case16-item2",
+        "price": 1001,
+        "qty": 1
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case16-item0: 5990.98",
+          "case16-item1: 6650.00",
+          "case16-item2: 855.85",
+          "Bonus: -674.84"
+        ],
+        "total": 12821.998,
+        "count": 4
+      },
+      "stdout": "Report generated. Total: 12821.998\nItems processed: 4\n",
+      "log_tail": "Total: 12821.998\n"
+    }
+  },
+  {
+    "items": [],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [],
+        "total": 0,
+        "count": 0
+      },
+      "stdout": "Report generated. Total: 0\nItems processed: 0\n",
+      "log_tail": "Total: 0\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case18-item0",
+        "price": 1000,
+        "qty": 3
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case18-item0: 3600.00"
+        ],
+        "total": 3600.0,
+        "count": 1
+      },
+      "stdout": "Report generated. Total: 3600.0\nItems processed: 1\n",
+      "log_tail": "Total: 3600.0\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case19-item0",
+        "price": 1683,
+        "qty": 4
+      },
+      {
+        "name": "case19-item1",
+        "price": 1001,
+        "qty": 8
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case19-item0: 5755.86",
+          "case19-item1: 6846.84",
+          "Bonus: -630.13"
+        ],
+        "total": 11972.564999999999,
+        "count": 3
+      },
+      "stdout": "Report generated. Total: 11972.564999999999\nItems processed: 3\n",
+      "log_tail": "Total: 11972.564999999999\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case20-item0",
+        "price": 1000,
+        "qty": 6
+      },
+      {
+        "name": "case20-item1",
+        "price": 1001,
+        "qty": 3
+      },
+      {
+        "name": "case20-item2",
+        "price": 3214,
+        "qty": 6
+      },
+      {
+        "name": "case20-item3",
+        "price": 0,
+        "qty": 5
+      },
+      {
+        "name": "case20-item4",
+        "price": 1001,
+        "qty": 7
+      },
+      {
+        "name": "case20-item5",
+        "price": 1000,
+        "qty": 8
+      },
+      {
+        "name": "case20-item6",
+        "price": 1001,
+        "qty": 4
+      }
+    ],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [
+          "case20-item0: 6000.00",
+          "case20-item1: 2702.70",
+          "case20-item2: 17355.60",
+          "case20-item3: 0.00",
+          "case20-item4: 6306.30",
+          "case20-item5: 8000.00",
+          "case20-item6: 3603.60",
+          "Bonus: -2198.41"
+        ],
+        "total": 41769.78999999999,
+        "count": 8
+      },
+      "stdout": "Report generated. Total: 41769.78999999999\nItems processed: 8\n",
+      "log_tail": "Total: 41769.78999999999\n"
+    }
+  },
+  {
+    "items": [],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [],
+        "total": 0,
+        "count": 0
+      },
+      "stdout": "Report generated. Total: 0\nItems processed: 0\n",
+      "log_tail": "Total: 0\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case22-item0",
+        "price": 0,
+        "qty": -1
+      },
+      {
+        "name": "case22-item1",
+        "price": 3741,
+        "qty": 4
+      },
+      {
+        "name": "case22-item2",
+        "price": 4292,
+        "qty": 8
+      },
+      {
+        "name": "case22-item3",
+        "price": 0,
+        "qty": 1
+      },
+      {
+        "name": "case22-item4",
+        "price": 1122,
+        "qty": 3
+      },
+      {
+        "name": "case22-item5",
+        "price": 0,
+        "qty": 0
+      },
+      {
+        "name": "case22-item6",
+        "price": 3211,
+        "qty": -1
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case22-item1: 12794.22",
+          "case22-item2: 29357.28",
+          "case22-item3: 0.00",
+          "case22-item4: 2877.93",
+          "Bonus: -2251.47"
+        ],
+        "total": 42777.9585,
+        "count": 5
+      },
+      "stdout": "Report generated. Total: 42777.9585\nItems processed: 5\n",
+      "log_tail": "Total: 42777.9585\n"
+    }
+  },
+  {
+    "items": [],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [],
+        "total": 0,
+        "count": 0
+      },
+      "stdout": "Report generated. Total: 0\nItems processed: 0\n",
+      "log_tail": "Total: 0\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case24-item0",
+        "price": 1001,
+        "qty": 0
+      },
+      {
+        "name": "case24-item1",
+        "price": 0,
+        "qty": 1
+      },
+      {
+        "name": "case24-item2",
+        "price": 4973,
+        "qty": 0
+      },
+      {
+        "name": "case24-item3",
+        "price": 1066,
+        "qty": 8
+      },
+      {
+        "name": "case24-item4",
+        "price": 1000,
+        "qty": 3
+      },
+      {
+        "name": "case24-item5",
+        "price": 1001,
+        "qty": 8
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case24-item1: 0.00",
+          "case24-item3: 9210.24",
+          "case24-item4: 3600.00",
+          "case24-item5: 8648.64",
+          "Bonus: -1072.94"
+        ],
+        "total": 20385.935999999998,
+        "count": 5
+      },
+      "stdout": "Report generated. Total: 20385.935999999998\nItems processed: 5\n",
+      "log_tail": "Total: 20385.935999999998\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case25-item0",
+        "price": 1001,
+        "qty": 4
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case25-item0: 3423.42"
+        ],
+        "total": 3423.4199999999996,
+        "count": 1
+      },
+      "stdout": "Report generated. Total: 3423.4199999999996\nItems processed: 1\n",
+      "log_tail": "Total: 3423.4199999999996\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case26-item0",
+        "price": 1000,
+        "qty": 3
+      },
+      {
+        "name": "case26-item1",
+        "price": 1000,
+        "qty": 0
+      }
+    ],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [
+          "case26-item0: 3000.00"
+        ],
+        "total": 3000,
+        "count": 1
+      },
+      "stdout": "Report generated. Total: 3000\nItems processed: 1\n",
+      "log_tail": "Total: 3000\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case27-item0",
+        "price": 1000,
+        "qty": 1
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case27-item0: 1200.00"
+        ],
+        "total": 1200.0,
+        "count": 1
+      },
+      "stdout": "Report generated. Total: 1200.0\nItems processed: 1\n",
+      "log_tail": "Total: 1200.0\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case28-item0",
+        "price": 1001,
+        "qty": 5
+      },
+      {
+        "name": "case28-item1",
+        "price": 5950,
+        "qty": 8
+      },
+      {
+        "name": "case28-item2",
+        "price": 0,
+        "qty": 4
+      },
+      {
+        "name": "case28-item3",
+        "price": 5872,
+        "qty": 1
+      },
+      {
+        "name": "case28-item4",
+        "price": 1001,
+        "qty": 4
+      },
+      {
+        "name": "case28-item5",
+        "price": 0,
+        "qty": 6
+      },
+      {
+        "name": "case28-item6",
+        "price": 644,
+        "qty": 6
+      },
+      {
+        "name": "case28-item7",
+        "price": 1001,
+        "qty": -1
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case28-item0: 4279.27",
+          "case28-item1: 40698.00",
+          "case28-item2: 0.00",
+          "case28-item3: 5020.56",
+          "case28-item4: 3423.42",
+          "case28-item5: 0.00",
+          "case28-item6: 3670.80",
+          "Bonus: -2854.60"
+        ],
+        "total": 54237.45225,
+        "count": 8
+      },
+      "stdout": "Report generated. Total: 54237.45225\nItems processed: 8\n",
+      "log_tail": "Total: 54237.45225\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case29-item0",
+        "price": 0,
+        "qty": 0
+      },
+      {
+        "name": "case29-item1",
+        "price": 1001,
+        "qty": 3
+      },
+      {
+        "name": "case29-item2",
+        "price": 1000,
+        "qty": 1
+      },
+      {
+        "name": "case29-item3",
+        "price": 1000,
+        "qty": 7
+      },
+      {
+        "name": "case29-item4",
+        "price": 0,
+        "qty": 6
+      },
+      {
+        "name": "case29-item5",
+        "price": 0,
+        "qty": -1
+      }
+    ],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [
+          "case29-item1: 2702.70",
+          "case29-item2: 1000.00",
+          "case29-item3: 7000.00",
+          "case29-item4: 0.00",
+          "Bonus: -535.14"
+        ],
+        "total": 10167.565,
+        "count": 5
+      },
+      "stdout": "Report generated. Total: 10167.565\nItems processed: 5\n",
+      "log_tail": "Total: 10167.565\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case30-item0",
+        "price": 0,
+        "qty": 7
+      },
+      {
+        "name": "case30-item1",
+        "price": 4467,
+        "qty": 3
+      },
+      {
+        "name": "case30-item2",
+        "price": 1001,
+        "qty": 3
+      },
+      {
+        "name": "case30-item3",
+        "price": 0,
+        "qty": 4
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case30-item0: 0.00",
+          "case30-item1: 14473.08",
+          "case30-item2: 3243.24",
+          "case30-item3: 0.00",
+          "Bonus: -885.82"
+        ],
+        "total": 16830.504,
+        "count": 5
+      },
+      "stdout": "Report generated. Total: 16830.504\nItems processed: 5\n",
+      "log_tail": "Total: 16830.504\n"
+    }
+  },
+  {
+    "items": [],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [],
+        "total": 0,
+        "count": 0
+      },
+      "stdout": "Report generated. Total: 0\nItems processed: 0\n",
+      "log_tail": "Total: 0\n"
+    }
+  },
+  {
+    "items": [],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [],
+        "total": 0,
+        "count": 0
+      },
+      "stdout": "Report generated. Total: 0\nItems processed: 0\n",
+      "log_tail": "Total: 0\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case33-item0",
+        "price": 1001,
+        "qty": 4
+      },
+      {
+        "name": "case33-item1",
+        "price": 2009,
+        "qty": 6
+      },
+      {
+        "name": "case33-item2",
+        "price": 1000,
+        "qty": 5
+      },
+      {
+        "name": "case33-item3",
+        "price": 1000,
+        "qty": 5
+      },
+      {
+        "name": "case33-item4",
+        "price": 1000,
+        "qty": 1
+      },
+      {
+        "name": "case33-item5",
+        "price": 0,
+        "qty": 0
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case33-item0: 4324.32",
+          "case33-item1: 13018.32",
+          "case33-item2: 6000.00",
+          "case33-item3: 6000.00",
+          "case33-item4: 1200.00",
+          "Bonus: -1527.13"
+        ],
+        "total": 29015.507999999998,
+        "count": 6
+      },
+      "stdout": "Report generated. Total: 29015.507999999998\nItems processed: 6\n",
+      "log_tail": "Total: 29015.507999999998\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case34-item0",
+        "price": 2899,
+        "qty": 2
+      },
+      {
+        "name": "case34-item1",
+        "price": 3529,
+        "qty": 0
+      },
+      {
+        "name": "case34-item2",
+        "price": 1000,
+        "qty": 7
+      },
+      {
+        "name": "case34-item3",
+        "price": 5696,
+        "qty": 4
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case34-item0: 4957.29",
+          "case34-item2: 6650.00",
+          "case34-item3: 19480.32",
+          "Bonus: -1554.38"
+        ],
+        "total": 29533.2295,
+        "count": 4
+      },
+      "stdout": "Report generated. Total: 29533.2295\nItems processed: 4\n",
+      "log_tail": "Total: 29533.2295\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case35-item0",
+        "price": 1001,
+        "qty": 6
+      },
+      {
+        "name": "case35-item1",
+        "price": 1000,
+        "qty": 9
+      },
+      {
+        "name": "case35-item2",
+        "price": 5160,
+        "qty": -1
+      },
+      {
+        "name": "case35-item3",
+        "price": 2937,
+        "qty": 5
+      },
+      {
+        "name": "case35-item4",
+        "price": 5092,
+        "qty": 0
+      },
+      {
+        "name": "case35-item5",
+        "price": 657,
+        "qty": 4
+      }
+    ],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [
+          "case35-item0: 5405.40",
+          "case35-item1: 9000.00",
+          "case35-item3: 13216.50",
+          "case35-item5: 2628.00",
+          "Bonus: -1512.50"
+        ],
+        "total": 28737.405000000002,
+        "count": 5
+      },
+      "stdout": "Report generated. Total: 28737.405000000002\nItems processed: 5\n",
+      "log_tail": "Total: 28737.405000000002\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case36-item0",
+        "price": 1001,
+        "qty": 8
+      },
+      {
+        "name": "case36-item1",
+        "price": 1000,
+        "qty": 5
+      },
+      {
+        "name": "case36-item2",
+        "price": 1001,
+        "qty": 6
+      },
+      {
+        "name": "case36-item3",
+        "price": 0,
+        "qty": 3
+      },
+      {
+        "name": "case36-item4",
+        "price": 0,
+        "qty": 2
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case36-item0: 8648.64",
+          "case36-item1: 6000.00",
+          "case36-item2: 6486.48",
+          "case36-item3: 0.00",
+          "case36-item4: 0.00",
+          "Bonus: -1056.76"
+        ],
+        "total": 20078.363999999998,
+        "count": 6
+      },
+      "stdout": "Report generated. Total: 20078.363999999998\nItems processed: 6\n",
+      "log_tail": "Total: 20078.363999999998\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case37-item0",
+        "price": 1001,
+        "qty": 3
+      },
+      {
+        "name": "case37-item1",
+        "price": 0,
+        "qty": 2
+      },
+      {
+        "name": "case37-item2",
+        "price": 0,
+        "qty": 8
+      },
+      {
+        "name": "case37-item3",
+        "price": 0,
+        "qty": 5
+      },
+      {
+        "name": "case37-item4",
+        "price": 4483,
+        "qty": 2
+      },
+      {
+        "name": "case37-item5",
+        "price": 0,
+        "qty": 2
+      },
+      {
+        "name": "case37-item6",
+        "price": 1000,
+        "qty": 4
+      },
+      {
+        "name": "case37-item7",
+        "price": 0,
+        "qty": 1
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case37-item0: 2567.56",
+          "case37-item1: 0.00",
+          "case37-item2: 0.00",
+          "case37-item3: 0.00",
+          "case37-item4: 7665.93",
+          "case37-item5: 0.00",
+          "case37-item6: 3800.00",
+          "case37-item7: 0.00",
+          "Bonus: -701.67"
+        ],
+        "total": 13331.820249999999,
+        "count": 9
+      },
+      "stdout": "Report generated. Total: 13331.820249999999\nItems processed: 9\n",
+      "log_tail": "Total: 13331.820249999999\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case38-item0",
+        "price": 0,
+        "qty": 1
+      },
+      {
+        "name": "case38-item1",
+        "price": 0,
+        "qty": 5
+      },
+      {
+        "name": "case38-item2",
+        "price": 1000,
+        "qty": 8
+      },
+      {
+        "name": "case38-item3",
+        "price": 1001,
+        "qty": 1
+      },
+      {
+        "name": "case38-item4",
+        "price": 113,
+        "qty": 5
+      },
+      {
+        "name": "case38-item5",
+        "price": 1001,
+        "qty": 4
+      }
+    ],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [
+          "case38-item0: 0.00",
+          "case38-item1: 0.00",
+          "case38-item2: 8000.00",
+          "case38-item3: 900.90",
+          "case38-item4: 565.00",
+          "case38-item5: 3603.60",
+          "Bonus: -653.48"
+        ],
+        "total": 12416.025,
+        "count": 7
+      },
+      "stdout": "Report generated. Total: 12416.025\nItems processed: 7\n",
+      "log_tail": "Total: 12416.025\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case39-item0",
+        "price": 0,
+        "qty": 7
+      },
+      {
+        "name": "case39-item1",
+        "price": 0,
+        "qty": 3
+      },
+      {
+        "name": "case39-item2",
+        "price": 0,
+        "qty": -1
+      },
+      {
+        "name": "case39-item3",
+        "price": 0,
+        "qty": 5
+      },
+      {
+        "name": "case39-item4",
+        "price": 1001,
+        "qty": 2
+      },
+      {
+        "name": "case39-item5",
+        "price": 1001,
+        "qty": 3
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case39-item0: 0.00",
+          "case39-item1: 0.00",
+          "case39-item3: 0.00",
+          "case39-item4: 2162.16",
+          "case39-item5: 3243.24"
+        ],
+        "total": 5405.4,
+        "count": 5
+      },
+      "stdout": "Report generated. Total: 5405.4\nItems processed: 5\n",
+      "log_tail": "Total: 5405.4\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case40-item0",
+        "price": 0,
+        "qty": 2
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case40-item0: 0.00"
+        ],
+        "total": 0.0,
+        "count": 1
+      },
+      "stdout": "Report generated. Total: 0.0\nItems processed: 1\n",
+      "log_tail": "Total: 0.0\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case41-item0",
+        "price": 1414,
+        "qty": -1
+      },
+      {
+        "name": "case41-item1",
+        "price": 1000,
+        "qty": 2
+      },
+      {
+        "name": "case41-item2",
+        "price": 0,
+        "qty": 3
+      },
+      {
+        "name": "case41-item3",
+        "price": 1001,
+        "qty": -1
+      },
+      {
+        "name": "case41-item4",
+        "price": 1001,
+        "qty": 7
+      }
+    ],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [
+          "case41-item1: 2000.00",
+          "case41-item2: 0.00",
+          "case41-item4: 6306.30"
+        ],
+        "total": 8306.3,
+        "count": 3
+      },
+      "stdout": "Report generated. Total: 8306.3\nItems processed: 3\n",
+      "log_tail": "Total: 8306.3\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case42-item0",
+        "price": 3272,
+        "qty": 2
+      },
+      {
+        "name": "case42-item1",
+        "price": 1001,
+        "qty": 0
+      },
+      {
+        "name": "case42-item2",
+        "price": 1543,
+        "qty": 3
+      },
+      {
+        "name": "case42-item3",
+        "price": 1000,
+        "qty": 2
+      },
+      {
+        "name": "case42-item4",
+        "price": 5487,
+        "qty": 2
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case42-item0: 7067.52",
+          "case42-item2: 4999.32",
+          "case42-item3: 2400.00",
+          "case42-item4: 11851.92",
+          "Bonus: -1315.94"
+        ],
+        "total": 25002.822,
+        "count": 5
+      },
+      "stdout": "Report generated. Total: 25002.822\nItems processed: 5\n",
+      "log_tail": "Total: 25002.822\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case43-item0",
+        "price": 1001,
+        "qty": 1
+      },
+      {
+        "name": "case43-item1",
+        "price": 1001,
+        "qty": 7
+      },
+      {
+        "name": "case43-item2",
+        "price": 0,
+        "qty": 6
+      },
+      {
+        "name": "case43-item3",
+        "price": 4492,
+        "qty": -1
+      },
+      {
+        "name": "case43-item4",
+        "price": 1000,
+        "qty": 5
+      },
+      {
+        "name": "case43-item5",
+        "price": 1001,
+        "qty": 0
+      },
+      {
+        "name": "case43-item6",
+        "price": 1001,
+        "qty": 0
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case43-item0: 855.85",
+          "case43-item1: 5990.98",
+          "case43-item2: 0.00",
+          "case43-item4: 4750.00",
+          "Bonus: -579.84"
+        ],
+        "total": 11016.998,
+        "count": 5
+      },
+      "stdout": "Report generated. Total: 11016.998\nItems processed: 5\n",
+      "log_tail": "Total: 11016.998\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case44-item0",
+        "price": 0,
+        "qty": 5
+      },
+      {
+        "name": "case44-item1",
+        "price": 1000,
+        "qty": 9
+      }
+    ],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [
+          "case44-item0: 0.00",
+          "case44-item1: 9000.00"
+        ],
+        "total": 9000,
+        "count": 2
+      },
+      "stdout": "Report generated. Total: 9000\nItems processed: 2\n",
+      "log_tail": "Total: 9000\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case45-item0",
+        "price": 0,
+        "qty": 5
+      },
+      {
+        "name": "case45-item1",
+        "price": 0,
+        "qty": 0
+      },
+      {
+        "name": "case45-item2",
+        "price": 1001,
+        "qty": 3
+      },
+      {
+        "name": "case45-item3",
+        "price": 0,
+        "qty": 3
+      },
+      {
+        "name": "case45-item4",
+        "price": 4556,
+        "qty": 5
+      },
+      {
+        "name": "case45-item5",
+        "price": 1000,
+        "qty": 1
+      },
+      {
+        "name": "case45-item6",
+        "price": 1000,
+        "qty": -1
+      },
+      {
+        "name": "case45-item7",
+        "price": 4140,
+        "qty": 6
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case45-item0: 0.00",
+          "case45-item2: 3243.24",
+          "case45-item3: 0.00",
+          "case45-item4: 24602.40",
+          "case45-item5: 1200.00",
+          "case45-item7: 26827.20",
+          "Bonus: -2793.64"
+        ],
+        "total": 53079.198,
+        "count": 7
+      },
+      "stdout": "Report generated. Total: 53079.198\nItems processed: 7\n",
+      "log_tail": "Total: 53079.198\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case46-item0",
+        "price": 0,
+        "qty": 2
+      },
+      {
+        "name": "case46-item1",
+        "price": 1678,
+        "qty": 2
+      },
+      {
+        "name": "case46-item2",
+        "price": 1000,
+        "qty": 9
+      },
+      {
+        "name": "case46-item3",
+        "price": 1001,
+        "qty": 5
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case46-item0: 0.00",
+          "case46-item1: 2869.38",
+          "case46-item2: 8550.00",
+          "case46-item3: 4279.27",
+          "Bonus: -784.93"
+        ],
+        "total": 14913.72225,
+        "count": 5
+      },
+      "stdout": "Report generated. Total: 14913.72225\nItems processed: 5\n",
+      "log_tail": "Total: 14913.72225\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case47-item0",
+        "price": 1000,
+        "qty": 8
+      },
+      {
+        "name": "case47-item1",
+        "price": 1000,
+        "qty": 9
+      },
+      {
+        "name": "case47-item2",
+        "price": 0,
+        "qty": 8
+      },
+      {
+        "name": "case47-item3",
+        "price": 1001,
+        "qty": 9
+      },
+      {
+        "name": "case47-item4",
+        "price": 778,
+        "qty": 1
+      },
+      {
+        "name": "case47-item5",
+        "price": 0,
+        "qty": 7
+      },
+      {
+        "name": "case47-item6",
+        "price": 1161,
+        "qty": -1
+      }
+    ],
+    "sales_type": "other",
+    "expected": {
+      "report": {
+        "lines": [
+          "case47-item0: 8000.00",
+          "case47-item1: 9000.00",
+          "case47-item2: 0.00",
+          "case47-item3: 8108.10",
+          "case47-item4: 778.00",
+          "case47-item5: 0.00",
+          "Bonus: -1294.31"
+        ],
+        "total": 24591.795,
+        "count": 7
+      },
+      "stdout": "Report generated. Total: 24591.795\nItems processed: 7\n",
+      "log_tail": "Total: 24591.795\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case48-item0",
+        "price": 1001,
+        "qty": 2
+      },
+      {
+        "name": "case48-item1",
+        "price": 1001,
+        "qty": 8
+      },
+      {
+        "name": "case48-item2",
+        "price": 0,
+        "qty": 7
+      }
+    ],
+    "sales_type": "retail",
+    "expected": {
+      "report": {
+        "lines": [
+          "case48-item0: 2162.16",
+          "case48-item1: 8648.64",
+          "case48-item2: 0.00",
+          "Bonus: -540.54"
+        ],
+        "total": 10270.259999999998,
+        "count": 4
+      },
+      "stdout": "Report generated. Total: 10270.259999999998\nItems processed: 4\n",
+      "log_tail": "Total: 10270.259999999998\n"
+    }
+  },
+  {
+    "items": [
+      {
+        "name": "case49-item0",
+        "price": 4021,
+        "qty": 2
+      },
+      {
+        "name": "case49-item1",
+        "price": 1001,
+        "qty": 7
+      },
+      {
+        "name": "case49-item2",
+        "price": 1703,
+        "qty": 0
+      }
+    ],
+    "sales_type": "wholesale",
+    "expected": {
+      "report": {
+        "lines": [
+          "case49-item0: 6875.91",
+          "case49-item1: 5990.98",
+          "Bonus: -643.34"
+        ],
+        "total": 12223.55025,
+        "count": 3
+      },
+      "stdout": "Report generated. Total: 12223.55025\nItems processed: 3\n",
+      "log_tail": "Total: 12223.55025\n"
+    }
+  }
+]
