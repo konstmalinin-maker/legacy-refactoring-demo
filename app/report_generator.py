@@ -1,7 +1,7 @@
 import datetime
-import smtplib
-from email.message import EmailMessage
 from collections.abc import Callable
+
+from app.notifiers import ReportNotifier
 
 DISCOUNT_RATE = 0.1
 TAX_RATE = 0.2
@@ -74,7 +74,7 @@ def generate_report(
     *,
     log_writer: Callable[[float], None] | None = None,
     printer: Callable[[str], None] | None = None,
-    smtp_settings: dict | None = None,
+    notifier: ReportNotifier | None = None,
 ) -> dict:
     """Calculate a report, log its total, and print its short summary."""
     lines, total = _build_report(items, sales_type)
@@ -87,12 +87,6 @@ def generate_report(
         "count": len(lines),
         "date": str(datetime.datetime.now()),
     }
-    if smtp_settings is not None:
-        message = EmailMessage()
-        message["From"] = smtp_settings["sender"]
-        message["To"] = smtp_settings["recipient"]
-        message["Subject"] = "Sales report"
-        message.set_content("\n".join(report["lines"]) + f"\nTotal: {total}")
-        with smtplib.SMTP(smtp_settings["host"], smtp_settings["port"], timeout=5) as session:
-            session.send_message(message)
+    if notifier is not None:
+        notifier.notify(report)
     return report
