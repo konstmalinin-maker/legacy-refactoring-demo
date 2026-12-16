@@ -4,7 +4,7 @@ from unittest.mock import patch, mock_open, call
 
 import pytest
 
-from app.report_generator import proc, proc_v2
+from app.report_generator import generate_report, generate_report_v2
 
 SAMPLE = [
     dict(name="Widget A", price=500, qty=2),
@@ -27,7 +27,7 @@ def isolate_effects():
 
 def test_retail_lines():
     """Retail tax follows the price discount; order of lines and omission of zero preserved."""
-    assert proc(SAMPLE, "retail") == {
+    assert generate_report(SAMPLE, "retail") == {
         "lines": ["Widget A: 1200.00", "Widget B: 1620.00", "Widget D: 720.00"],
         "total": pytest.approx(3540.0), "count": 3, "date": str(FIXED),
     }
@@ -35,12 +35,12 @@ def test_retail_lines():
 
 def test_wholesale_total():
     """Wholesale factor applies after the per-item reduction."""
-    assert proc(SAMPLE, "wholesale")["total"] == pytest.approx(2802.5)
+    assert generate_report(SAMPLE, "wholesale")["total"] == pytest.approx(2802.5)
 
 
 def test_bonus_count_legacy_quirk():
     """The count includes the bonus line even though it is not an item."""
-    result = proc([dict(name="Expensive", price=5000, qty=3)], "retail")
+    result = generate_report([dict(name="Expensive", price=5000, qty=3)], "retail")
     assert result["total"] == pytest.approx(15390)
     assert result["lines"] == ["Expensive: 16200.00", "Bonus: -810.00"]
     assert result["count"] == 2
@@ -49,7 +49,7 @@ def test_bonus_count_legacy_quirk():
 def test_append_log(isolate_effects):
     """Append mode, one record, exact clock stamp and total."""
     handle, _ = isolate_effects
-    proc([], "retail")
+    generate_report([], "retail")
     handle.assert_called_once_with("report.log", "a")
     handle().write.assert_called_once_with(f"{FIXED} - Total: 0\n")
 
@@ -57,7 +57,7 @@ def test_append_log(isolate_effects):
 def test_print_summary(isolate_effects):
     """Preserve both stdout messages, their order and formatting."""
     _, printer = isolate_effects
-    proc([], "retail")
+    generate_report([], "retail")
     assert printer.call_args_list == [
         call("Report generated. Total: 0"), call("Items processed: 0")
     ]
@@ -65,14 +65,14 @@ def test_print_summary(isolate_effects):
 
 def test_empty_report():
     """Initial zero remains an int, as reflected in the legacy report and its output."""
-    result = proc([], "retail")
+    result = generate_report([], "retail")
     assert result == {"lines": [], "total": 0, "count": 0, "date": str(FIXED)}
     assert type(result["total"]) is int
 
 
 def test_nonpositive_quantities():
     """Both zero and negative item quantities are skipped."""
-    result = proc([dict(name="X", price=200, qty=0), dict(name="Y", price=300, qty=-2)], "retail")
+    result = generate_report([dict(name="X", price=200, qty=0), dict(name="Y", price=300, qty=-2)], "retail")
     assert result["lines"] == []
     assert result["total"] == 0
 
@@ -80,22 +80,22 @@ def test_nonpositive_quantities():
 def test_duplicate_matches():
     """Both legacy entry points produce the same result under identical inputs."""
     for sales_type in ("retail", "wholesale", "other"):
-        assert proc(SAMPLE, sales_type) == proc_v2(SAMPLE, sales_type)
+        assert generate_report(SAMPLE, sales_type) == generate_report_v2(SAMPLE, sales_type)
 
 
 def test_unknown_type_uses_base_price():
     """Unknown types are accepted and receive neither VAT nor wholesale factor."""
-    assert proc([dict(name="X", price=100, qty=1)], "unknown")["lines"] == ["X: 100.00"]
+    assert generate_report([dict(name="X", price=100, qty=1)], "unknown")["lines"] == ["X: 100.00"]
 
 
 @pytest.mark.parametrize("price,expected", [(1000, 1000.0), (1001, 900.9)])
 def test_discount_strict_threshold(price, expected):
     """At the exact threshold there is no reduction; immediately above, there is."""
-    assert proc([dict(name="X", price=price, qty=1)], "unknown")["total"] == pytest.approx(expected)
+    assert generate_report([dict(name="X", price=price, qty=1)], "unknown")["total"] == pytest.approx(expected)
 
 
 def test_bonus_strict_threshold():
     """A total equal to 10000 does not qualify."""
-    result = proc([dict(name="X", price=1000, qty=10)], "other")
+    result = generate_report([dict(name="X", price=1000, qty=10)], "other")
     assert result["lines"] == ["X: 10000.00"]
     assert result["total"] == 10000
