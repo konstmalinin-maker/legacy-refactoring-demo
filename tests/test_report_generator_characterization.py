@@ -111,3 +111,10 @@ def test_custom_writer_and_printer(isolate_effects):
     assert output == ["Report generated. Total: 3540.0", "Items processed: 3"]
     handle.assert_not_called()
     printer.assert_not_called()
+
+
+def test_export_sprout_method():
+    """New explicit contract: 7% duty, no retail VAT, usual price discount."""
+    result = generate_report([dict(name="X", price=1500, qty=1)], "export")
+    assert result["total"] == pytest.approx(1444.5)
+    assert result["lines"] == ["X: 1444.50"]
