@@ -3,6 +3,10 @@ import datetime
 DISCOUNT_RATE = 0.1
 TAX_RATE = 0.2
 LOG_FILE = "report.log"
+PRICE_THRESHOLD = 1000
+WHOLESALE_FACTOR = 0.95
+BIG_ORDER_THRESHOLD = 10000
+BONUS_RATE = 0.05
 
 
 def generate_report(items, sales_type):
@@ -13,18 +17,18 @@ def generate_report(items, sales_type):
         if item['qty'] <= 0:
             continue
         price = item['price']
-        if price > 1000:
+        if price > PRICE_THRESHOLD:
             price = price * (1 - DISCOUNT_RATE)
         if sales_type == 'retail':
             price = price * (1 + TAX_RATE)
         elif sales_type == 'wholesale':
-            price = price * 0.95
+            price = price * WHOLESALE_FACTOR
         line_total = price * item['qty']
         total += line_total
         report_lines.append(f"{item['name']}: {line_total:.2f}")
 
-    if total > 10000:
-        bonus = total * 0.05
+    if total > BIG_ORDER_THRESHOLD:
+        bonus = total * BONUS_RATE
         total -= bonus
         report_lines.append(f"Bonus: -{bonus:.2f}")
 
@@ -49,18 +53,18 @@ def generate_report_v2(items, sales_type):
         if item['qty'] <= 0:
             continue
         price = item['price']
-        if price > 1000:
+        if price > PRICE_THRESHOLD:
             price = price * (1 - DISCOUNT_RATE)
         if sales_type == 'retail':
             price = price * (1 + TAX_RATE)
         elif sales_type == 'wholesale':
-            price = price * 0.95
+            price = price * WHOLESALE_FACTOR
         line_total = price * item['qty']
         total += line_total
         report_lines.append(f"{item['name']}: {line_total:.2f}")
 
-    if total > 10000:
-        bonus = total * 0.05
+    if total > BIG_ORDER_THRESHOLD:
+        bonus = total * BONUS_RATE
         total -= bonus
         report_lines.append(f"Bonus: -{bonus:.2f}")
 
